@@ -1,0 +1,196 @@
+/* ====== RESET STYLE ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ====== BODY ====== */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    animation: fadeInBody 1s ease-in forwards;
+    background-image: url("../IMG/BG.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* ====== ANIMASI BODY MASUK ====== */
+@keyframes fadeInBody {
+    from {
+        opacity: 0;
+        transform: scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ====== CONTAINER (WELCOME + LOGIN BOX) ====== */
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: transparent;
+    width: 80%;
+    max-width: 900px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    animation: slideUp 1.2s ease;
+    transition: transform 0.3s ease;
+}
+
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+/* ====== ANIMASI CONTAINER ====== */
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* ====== WELCOME BOX ====== */
+.welcome-box {
+    flex: 1;
+    text-align: center;
+    padding-right: 40px;
+    animation: fadeInText 1.5s ease;
+}
+
+.welcome-box h2 {
+    font-size: 2.2rem;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.welcome-box p {
+    color: #ffffff;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* ====== ANIMASI TEKS ====== */
+@keyframes fadeInText {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ====== LOGIN BOX ====== */
+.Login_container {
+    flex: 1;
+    background: transparent;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.05);
+    animation: fadeInRight 1.5s ease;
+}
+
+.Login_container h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+/* ====== FORM ====== */
+.Login_container form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.Login_container label {
+    margin-bottom: 5px;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.Login_container input {
+    padding: 10px;
+    border: 1px solid #dcdde1;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.Login_container input:focus {
+    border-color: #0984e3;
+    box-shadow: 0 0 5px rgba(9, 132, 227, 0.4);
+    outline: none;
+    transform: scale(1.02);
+}
+
+/* ====== BUTTON LOGIN ====== */
+.Login_container button {
+    background: #0984e3;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.Login_container button:hover {
+    background: #74b9ff;
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(9, 132, 227, 0.3);
+}
+
+/* ====== LINK AKUN ====== */
+.Login_container p {
+    text-align: center;
+    margin-top: 15px;
+    color: #ffffff;
+}
+
+.Login_container a {
+    color: #ffffff;
+    text-decoration: underline;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.Login_container a:hover {
+    color: #74b9ff;
+    text-decoration: underline;
+}
+
+/* ====== RESPONSIF (HP/TABLET) ====== */
+@media (max-width: 768px) {
+    body {
+        height: auto;
+        padding: 40px 0;
+    }
+
+    .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .welcome-box {
+        padding-right: 0;
+    }
+}

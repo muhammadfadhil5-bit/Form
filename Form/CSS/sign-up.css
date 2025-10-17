@@ -1,0 +1,107 @@
+/* Reset default browser style */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Body style */
+body {
+    min-height: 100vh;
+    background-image: url("../IMG/BG.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Form container */
+form {
+    background-color:transparent;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 420px;
+    transition: all 0.3s ease;
+}
+
+form:hover {
+    transform: translateY(-5px);
+}
+
+/* Judul */
+h2 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 50px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* Label dan input */
+label {
+    display: block;
+    color: #ffffff;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1.5px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.2s ease;
+    margin-bottom: 15px;
+}
+
+input:focus {
+    border-color: #2575fc;
+    box-shadow: 0 0 5px rgba(37, 117, 252, 0.5);
+}
+
+input[type="date"] {
+    background-color: #ffffff;
+    color: #7f7d7d; /* warna teks tanggal */
+    border: none;
+}
+
+/* Tombol */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #2575fc;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #1b5cd6;
+}
+
+/* Responsif */
+@media (max-width: 480px) {
+    form {
+        padding: 25px;
+        max-width: 90%;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    input, button {
+        font-size: 14px;
+    }
+}
